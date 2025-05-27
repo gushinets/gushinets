@@ -20,4 +20,4 @@ Here are some ideas to get you started:
 - Top Skills & Technologies: C/C++ · Java · Python 
 - 🔭 I’m currently working on AI data intelligence platform
 - 🌱 I’m currently learning AI tools and LLMs internals
-- 📫 How to reach me: https://www.linkedin.com/in/mikhail-gushinets/
+- 📫 How to reach me: www.linkedin.com/in/mikhail-gushinets
