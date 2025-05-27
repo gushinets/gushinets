@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- I am seasoned engineering leader with 20+ years of C/C++ software development and 6+ years in technical and people managemen
+- Expertise in high-performance C/C++ systems, memory optimization, and cross-platform application architecture
+- Top Skills & Technologies: C/C++ · Java · Python 
+- 🔭 I’m currently working on AI data intelligence platform
+- 🌱 I’m currently learning AI tools and LLMs internals
+- 📫 How to reach me: https://www.linkedin.com/in/mikhail-gushinets/
